@@ -137,43 +137,43 @@ If you find this curated list helpful, please consider:
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo (Community Edition)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Community Edition)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Comprehensive open-source ERP and HR suite featuring employee directory, organizational charts, time off, and workforce planning integrations.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Leading open-source HRMS covering full employee lifecycle, attendance, leaves, shifts, recruitment, and organizational hierarchy; serves as the employee data foundation for building custom workforce planning algorithms.
 
-- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   Enterprise business management and HRM suite with employee time tracking, shift scheduling, project capacity planning, department budgeting, and workforce cost analytics.
 
-- **[dabeng/OrgChart](https://github.com/dabeng/OrgChart)** [![GitHub stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social&color=white)](https://github.com/dabeng/OrgChart/stargazers)  
+- **[dabeng/OrgChart](https://github.com/dabeng/OrgChart)** [![GitHub_Stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social&color=white)](https://github.com/dabeng/OrgChart/stargazers)  
   JavaScript organization chart plugin for visualizing reporting structures and department headcounts.
 
-- **[Timefold Solver](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
+- **[Timefold Solver](https://github.com/TimefoldAI/timefold-solver)** [![GitHub_Stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
   Open-source AI constraint solver (active evolution of OptaPlanner) specialized in employee shift rostering, nurse scheduling, capacity planning, and labor law compliance optimization.
 
-- **[Staffjoy v2](https://github.com/Staffjoy/v2)** [![GitHub stars](https://img.shields.io/github/stars/Staffjoy/v2?style=social&color=white)](https://github.com/Staffjoy/v2/stargazers)  
+- **[Staffjoy v2](https://github.com/Staffjoy/v2)** [![GitHub_Stars](https://img.shields.io/github/stars/Staffjoy/v2?style=social&color=white)](https://github.com/Staffjoy/v2/stargazers)  
   Production-grade microservices application for small-to-midsize workforce management, with shift scheduling, time tracking, and automated schedule notifications.
 
-- **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Modern open-source HR software with employee directory, shift assignment, leave tracking, performance appraisals, and onboarding workflows; Docker deployment available.
 
-- **[bumbeishvili/org-chart](https://github.com/bumbeishvili/org-chart)** [![GitHub stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
+- **[bumbeishvili/org-chart](https://github.com/bumbeishvili/org-chart)** [![GitHub_Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
   Highly customizable D3.js org chart component with expand/collapse animations and custom HTML templates.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Comprehensive open-source HRM with employee information management, leave management, attendance tracking, recruitment workflows, and organizational structure mapping.
 
-- **[PyWorkforce](https://github.com/rodrigo-arenas/pyworkforce)** [![GitHub stars](https://img.shields.io/github/stars/rodrigo-arenas/pyworkforce?style=social&color=white)](https://github.com/rodrigo-arenas/pyworkforce/stargazers)  
+- **[PyWorkforce](https://github.com/rodrigo-arenas/pyworkforce)** [![GitHub_Stars](https://img.shields.io/github/stars/rodrigo-arenas/pyworkforce?style=social&color=white)](https://github.com/rodrigo-arenas/pyworkforce/stargazers)  
   Python library for workforce management implementing Erlang C queuing simulation, capacity planning, and multi-skill shift scheduling using Mixed Integer Linear Programming (MILP).
 
-- **[R-for-HR](https://github.com/davidcaughlin/R-for-HR)** [![GitHub stars](https://img.shields.io/github/stars/davidcaughlin/R-for-HR?style=social&color=white)](https://github.com/davidcaughlin/R-for-HR/stargazers)  
+- **[R-for-HR](https://github.com/davidcaughlin/R-for-HR)** [![GitHub_Stars](https://img.shields.io/github/stars/davidcaughlin/R-for-HR?style=social&color=white)](https://github.com/davidcaughlin/R-for-HR/stargazers)  
   Companion repository for building people analytics frameworks, turnover modeling, and HR data pipelines using R.
 
-- **[shift-scheduler](https://github.com/robol/shift-scheduler)** [![GitHub stars](https://img.shields.io/github/stars/robol/shift-scheduler?style=social&color=white)](https://github.com/robol/shift-scheduler/stargazers)  
+- **[shift-scheduler](https://github.com/robol/shift-scheduler)** [![GitHub_Stars](https://img.shields.io/github/stars/robol/shift-scheduler?style=social&color=white)](https://github.com/robol/shift-scheduler/stargazers)  
   Java-based shift scheduling tool built on GLPK integer optimization to compute work shifts according to employee preferences and hard constraints.
 
-- **[cognis-digital/orgchart](https://github.com/cognis-digital/orgchart)** [![GitHub stars](https://img.shields.io/github/stars/cognis-digital/orgchart?style=social&color=white)](https://github.com/cognis-digital/orgchart/stargazers)  
+- **[cognis-digital/orgchart](https://github.com/cognis-digital/orgchart)** [![GitHub_Stars](https://img.shields.io/github/stars/cognis-digital/orgchart?style=social&color=white)](https://github.com/cognis-digital/orgchart/stargazers)  
   CLI utility for generating org charts and headcount models from CSV/HRIS exports; calculates span of control and validates reporting cycles.
 
 ### Additional Open-Source Concepts
